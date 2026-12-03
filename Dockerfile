@@ -1,4 +1,4 @@
-FROM node:24.16.0-trixie-slim AS base
+FROM node:24.23.0-trixie-slim@sha256:83079001d4ca6bf276035aa1c7b819b9542fc87a858a4fdc52ccc014bbf92143 AS base
 
 # Install dependencies only when needed
 FROM base AS deps
