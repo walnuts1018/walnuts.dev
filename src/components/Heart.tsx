@@ -30,10 +30,12 @@ export default function Heart() {
   }
 
   useEffect(() => {
-    document.documentElement.style.setProperty(
-      "--heart-interval",
-      `${60 / heartRate}s`
-    );
+    if (heartRate > 0) {
+      document.documentElement.style.setProperty(
+        "--heart-interval",
+        `${60 / heartRate}s`
+      );
+    }
   }, [heartRate]);
 
   return (
