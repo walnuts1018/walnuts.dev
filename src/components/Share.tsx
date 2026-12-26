@@ -1,13 +1,13 @@
 "use client";
 import {
-  TwitterShareButton,
+  XShareButton,
   HatenaShareButton,
   LineShareButton,
   FacebookShareButton,
-  TwitterIcon,
-  HatenaIcon,
-  LineIcon,
-  FacebookIcon,
+  XLegacyIcon,
+  HatenaLegacyIcon,
+  LineLegacyIcon,
+  FacebookLegacyIcon,
 } from "react-share";
 
 const URL = "https://walnuts.dev";
@@ -22,17 +22,17 @@ export default function Share({
 }) {
   return (
     <div className={className}>
-      <TwitterShareButton url={URL} title={title + "@walnuts1018\n"}>
-        <TwitterIcon size={size} round={true} />
-      </TwitterShareButton>
+      <XShareButton url={URL} text={title + "@walnuts1018\n"}>
+        <XLegacyIcon size={size} round={true} />
+      </XShareButton>
       <FacebookShareButton url={URL} title={title}>
-        <FacebookIcon size={size} round={true} />
+        <FacebookLegacyIcon size={size} round={true} />
       </FacebookShareButton>
-      <HatenaShareButton url={URL} title={title}>
-        <HatenaIcon size={size} round={true} />
+      <HatenaShareButton url={URL} shareTitle={title}>
+        <HatenaLegacyIcon size={size} round={true} />
       </HatenaShareButton>
-      <LineShareButton url={URL} title={title}>
-        <LineIcon size={size} round={true} />
+      <LineShareButton url={URL} text={title}>
+        <LineLegacyIcon size={size} round={true} />
       </LineShareButton>
     </div>
   );
