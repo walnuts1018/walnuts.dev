@@ -29,7 +29,7 @@ async function getAccessToken(): Promise<string> {
   );
   const body = new URLSearchParams({
     grant_type: "client_credentials",
-    scope: `openid urn:zitadel:iam:org:project:id:${projectId}:aud urn:zitadel:iam:org:project:roles`,
+    scope: `openid urn:zitadel:iam:org:project:id:${projectId}:aud urn:zitadel:iam:org:projects:roles`,
   });
 
   const res = await fetch(tokenUrl, {
