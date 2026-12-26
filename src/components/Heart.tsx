@@ -42,7 +42,7 @@ export default function Heart() {
     <div className="">
       <Link
         className="flex h-10 w-10 items-center justify-center rounded-full border-red-500 bg-white p-0 text-3xl shadow-md outline-hidden duration-200 hover:scale-110 sm:h-12 sm:w-12 sm:text-4xl"
-        href="https://grafana.walnuts.dev/public-dashboards/e6b8482ee79a488f9201b190be2bafac"
+        href="https://grafana.walnuts.dev/public-dashboards/40dcb66f151d4b94a7941bd298a6d1d4"
         target="_blank"
         onMouseEnter={() => setShowDetail(true)}
         onMouseLeave={() => setShowDetail(false)}
